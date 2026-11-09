@@ -1,3 +1,5 @@
+# Building Rustix
+
 ## Prerequisites
 
 - Rust stable with `rustfmt`; the repository pins these in `rust-toolchain.toml`.
